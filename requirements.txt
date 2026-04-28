@@ -11,7 +11,7 @@ numpy
 scipy
 scikit-learn
 lightgbm>=3.3.0
-xgboost>=1.6.0
+xgboost>=2.1.4
 catboost>=1.1.0
 torch
 torchvision
